@@ -1,6 +1,15 @@
 [common]
 CONFIG_LOG_BUF_SHIFT=20
 CONFIG_RTC_INTF_DEV_UIE_EMUL=y
+# Bluetooth Low Energy support for mobile-management (BLE peripheral).
+# Built as modules so they stay unloaded (blacklisted) by default;
+# loaded on demand when the mobile-management feature is enabled.
+CONFIG_BT=m
+CONFIG_BT_HCIBTUSB=m
+CONFIG_BT_HCIBTUSB_RTL=y
+CONFIG_BT_HCIBTUSB_BCM=y
+CONFIG_BT_HCIBTUSB_MTK=y
+CONFIG_RFKILL=y
 ###-> mellanox_common-start
 ###-> mellanox_common-end
 

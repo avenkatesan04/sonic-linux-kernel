@@ -1,6 +1,15 @@
 CONFIG_LOG_BUF_SHIFT=20
 CONFIG_RTC_INTF_DEV_UIE_EMUL=y
 
+# Bluetooth Low Energy support for mobile-management (BLE peripheral).
+# Built as modules; blacklisted by default, loaded on demand.
+CONFIG_BT=m
+CONFIG_BT_HCIBTUSB=m
+CONFIG_BT_HCIBTUSB_RTL=y
+CONFIG_BT_HCIBTUSB_BCM=y
+CONFIG_BT_HCIBTUSB_MTK=y
+CONFIG_RFKILL=y
+
 # Unset to enable UBIFS on flash
 CONFIG_MTD_SPI_NOR_USE_4K_SECTORS=n
 ###-> mellanox_common-start
